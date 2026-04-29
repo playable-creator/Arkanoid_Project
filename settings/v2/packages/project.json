@@ -1,0 +1,22 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "width": 1080,
+      "fitHeight": true,
+      "fitWidth": false,
+      "height": 1920
+    }
+  },
+  "custom_joint_texture_layouts": [],
+  "layer": [],
+  "physics": {
+    "collisionGroups": [],
+    "collisionMatrix": {
+      "0": 1,
+      "1": 2,
+      "2": 0,
+      "3": 0
+    }
+  }
+}
